@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 -->
 
 
-## Vistor Count  
-https://profile-counter.glitch.me/pt0303ff/count.svg
+## Visitor Count  
+![訪問量](https://profile-counter.glitch.me/pt0303ff/count.svg)
 ---
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pt0303ff/pt0303ff/output/github-snake-dark.svg" />
