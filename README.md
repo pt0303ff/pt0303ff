@@ -16,8 +16,7 @@ Here are some ideas to get you started:
 -->
 
 
-## Visitor Count  
-![Profile Views](https://komarev.com/ghpvc/?username=pt0303ff&style=for-the-badge&color=yellow)
+## Visitor Count  ![Profile Views](https://komarev.com/ghpvc/?username=pt0303ff&style=plastic&color=yellow)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pt0303ff/pt0303ff/output/github-snake-dark.svg" />
