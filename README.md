@@ -19,4 +19,8 @@ Here are some ideas to get you started:
 ## Vistor Count  
 ![image](https://profile-counter.glitch.me/pt0303f/count.svg)
 ---
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pt0303ff/pt0303ff/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pt0303ff/pt0303ff/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/pt0303ff/pt0303ff/output/github-snake.svg" />
+</picture>
